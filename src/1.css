@@ -1,0 +1,53 @@
+*{
+    color: white;
+}
+.Padre{
+    height: 560px;
+    width: 1300px;
+    background-color: gray;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 1fr 1fr 4fr 1fr;
+}
+.Titulo{
+    grid-column: 1/4;
+    grid-row: 1/2;
+    background-color: black;
+    height: 100px;
+    width: 1400px   ;
+}
+.Menu{
+    grid-column: 1/4;
+    grid-row: 2/3;
+    background-color: blue  ;
+    height: 100px;
+    width: 1400px   ;
+}
+.Nombre{
+    grid-column: 1/2;
+    grid-row: 3/4;
+    background-color: black;
+    height: 300px;
+    width: 350px;
+}
+.Contenido{
+    grid-column: 2/3;
+    grid-row: 3/4;
+    background-color: brown;
+    height: 300px;
+    width: 700px;
+}
+.Enlaze{
+    grid-column: 3/3;
+    grid-row: 3/4;
+    background-color: black;
+    height: 300px;
+    width: 350px;
+}
+.Pie{
+    grid-column: 1/4;
+    grid-row: 4/5;
+    background-color: green;
+    width: 1400px;
+    height: 100px;
+}
